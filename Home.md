@@ -3,4 +3,5 @@ This wiki gives a simple demonstration on how to configure a Sodaq One node and 
 Detailed instructions can be found here:
 * [Sodaq One configuration](https://github.com/salekd/TTNnode/wiki/Sodaq-One-configuration)
 * [Cayenne dashboard](https://github.com/salekd/TTNnode/wiki/Cayenne-dashboard)
+* [Storage API](https://github.com/salekd/TTNnode/wiki/Storage-API)
 * [TTN mapper](https://github.com/salekd/TTNnode/wiki/TTN-mapper)
