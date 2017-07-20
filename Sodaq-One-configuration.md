@@ -1,10 +1,10 @@
 ### Arduino IDE
 
 1. Download the latest Arduino IDE from https://www.arduino.cc/en/Main/Software
-2. In order to install the board files you will need to first add the SODAQ board manager URL
+2. Add the SODAQ board manager URL
 http://downloads.sodaq.net/package_sodaq_index.json
-to File → Preferences → Additional Board Manager URLs.
-3. Select SODAQ ONE board.
+to File → Preferences → Additional Board Manager URLs and install the SODAQ board files.
+3. Select SODAQ ONE board from Tools.
 4. Install the SODAQ RN2483 library. Search for RN2483 under Sketch → Include Library → Manage Libraries...
 
 
@@ -13,6 +13,8 @@ to File → Preferences → Additional Board Manager URLs.
 ### Sodaq One configuration
 
 The configuration is based on the code from https://github.com/SodaqMoja/SodaqOne-UniversalTracker-v2
+
+In order to reduce the battery consumption, the GPS usage is disabled and only the temperature and the battery status are sent. The following modifications are made in the code:
 
 Modifications in `SodaqOneTracker_v2/Config.cpp`
 
@@ -88,3 +90,6 @@ Modifications in `SodaqOneTracker_v2/SodaqOneTracker_v2.ino`
 ### Links
 
 * http://ww1.microchip.com/downloads/en/DeviceDoc/40001784B.pdf
+* http://support.sodaq.com/sodaq-one/sodaq-one/
+* http://support.sodaq.com/sodaq-one/getting-started/
+* http://support.sodaq.com/sodaq-one/loraone-lora-basic-sketch/
