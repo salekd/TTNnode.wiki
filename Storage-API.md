@@ -14,7 +14,7 @@ res = requests.get(url, headers=headers)
 data = res.json()
 ```
 
-This is an example data from one event:
+This is an example data from one event with the battery status in channel 2 and temperature in channel 3:
 
 ```
 {u'raw': u'AgJooANnAPo=', u'analog_in_2': 267.84, u'time': u'2017-07-20T12:34:53.197344941Z', u'temperature_3': 25, u'device_id': u'my_first_sodaq_one'}
