@@ -4,6 +4,7 @@
 2. Add new Device/Widget as Cayenne LPP. Select The Things Network from the Lora options and search for Sodaq One.
 3. In order to see a dashboard, the Cayenne integration needs to be enabled through TTN console.
    * See the instructions here: https://mydevices.com/cayenne/docs/lora/#lora-the-things-network-create-application
+   * In order to see human-readable data in the console, choose Cayenne LPP under the Payload Formats.
    * Link to my TTN applications: https://console.thethingsnetwork.org/applications/gps_tracker_sodaq_workshop
 
 The dashboard can be seen here: https://cayenne.mydevices.com/cayenne/dashboard/lora/da0a8a30-6c65-11e7-8378-e1a615c9f526
