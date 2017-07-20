@@ -8,5 +8,5 @@ Everyone with a smartphone and a TTN node in a pocket can contribute to the mapp
    * Application ID and Application Access Key from https://console.thethingsnetwork.org/applications/gps_tracker_sodaq_workshop
 
 Links to my gateway:
-   * https://console.thethingsnetwork.org/gateways/eui-b827ebfffe8bd241 https://ttnmapper.org/?gateway=B827EBFFFE8BD241
+   * https://console.thethingsnetwork.org/gateways/eui-b827ebfffe8bd241
    * http://ttnmapper.org/?gateway=B827EBFFFE8BD241
