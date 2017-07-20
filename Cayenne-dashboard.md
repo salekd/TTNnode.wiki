@@ -1,13 +1,16 @@
-Cayenne Low Power Payload
+### Create a Cayenne (myDevices) dashboard
+
+1. Go to https://cayenne.mydevices.com/cayenne/dashboard/start
+2. Add new Device/Widget as Cayenne LPP. Select The Things Network and search for Sodaq One.
+3. In order to see a dashboard, the Cayenne integration needs to be enabled through TTN console.
+   * See the instructions here: https://mydevices.com/cayenne/docs/lora/#lora-the-things-network-create-application
+   * Link to my TTN applications: https://console.thethingsnetwork.org/applications/gps_tracker_sodaq_workshop
+
+The dashboard can be seen here: https://cayenne.mydevices.com/cayenne/dashboard/lora/da0a8a30-6c65-11e7-8378-e1a615c9f526
+
+
+
+***
+### Cayenne Low Power Payload
 
 https://mydevices.com/cayenne/docs/lora/#lora-cayenne-low-power-payload
-
-Add the Cayenne integration throught TTN console
-
-https://mydevices.com/cayenne/docs/lora/#lora-the-things-network-create-application
-
-https://console.thethingsnetwork.org/applications/gps_tracker_sodaq_workshop
-
-Add new Device/Widget as Cayenne LPP
-
-https://cayenne.mydevices.com/cayenne/dashboard/lora/da0a8a30-6c65-11e7-8378-e1a615c9f526
