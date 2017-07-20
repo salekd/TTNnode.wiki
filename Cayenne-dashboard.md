@@ -7,7 +7,7 @@
    * In order to see human-readable data in the console, choose Cayenne LPP under the Payload Formats.
    * Link to my TTN applications: https://console.thethingsnetwork.org/applications/gps_tracker_sodaq_workshop
 
-The dashboard can be seen here: https://cayenne.mydevices.com/cayenne/dashboard/lora/da0a8a30-6c65-11e7-8378-e1a615c9f526
+The dashboard can be seen here: https://cayenne.mydevices.com/cayenne/dashboard/lora/
 
 
 
