@@ -22,6 +22,7 @@ Modifications in `SodaqOneTracker_v2/Config.cpp`
 
 ```
     _defaultFixInterval = 0;//15;
+    _repeatCount = 5;//0;
     _isAdrOn = 0;//1;
     _spreadingFactor = 12;//7;
     _isGpsOn = 0;//1;
